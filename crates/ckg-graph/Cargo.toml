@@ -1,0 +1,6 @@
+[package]
+name = "ckg-graph"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
